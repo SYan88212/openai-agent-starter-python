@@ -1,0 +1,17 @@
+{
+  "name": "ai-investor-agent",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "nodeVersion": "22.11.0",
+  "headers": [
+    {
+      "source": "/*",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ]
+}
